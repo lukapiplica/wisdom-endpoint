@@ -5,7 +5,9 @@ import os
 app = FastAPI()
 
 def get_random_quote():
-    file_path = os.path.join(os.path.dirname(__file__), "quotes.txt")
+    current_dir = os.path.dirname(__file__)
+    file_path = os.path.join(current_dir, "quotes.txt")
+    
     try:
         if not os.path.exists(file_path):
             return "quotes.txt not found."
@@ -17,6 +19,7 @@ def get_random_quote():
     except Exception as e:
         return f"Error: {str(e)}"
 
+@app.get("/")
 @app.get("/quote.svg")
 def get_quote():
     quote = get_random_quote()
