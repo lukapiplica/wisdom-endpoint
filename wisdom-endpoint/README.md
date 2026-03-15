@@ -15,4 +15,4 @@ A simple FastAPI-based service that generates random "Cyber Sun Tzu" quotes as S
 ## How to use
 
 Add the following line to your GitHub README:
-`![Cyber Quote](https://github1630-cyber-wisdom-api.hf.space/quote.svg)`
+`![Cyber Wisdom](https://lukapiplica-cyber-wisdom-api.hf.space/quote.svg)`
